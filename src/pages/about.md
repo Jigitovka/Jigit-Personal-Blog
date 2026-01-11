@@ -3,35 +3,21 @@ layout: ../layouts/AboutLayout.astro
 title: "About"
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+I'm Davit Vardapetyan - an information security enthusiast from Armenia with a strong focus on web technologies and practical penetration testing. I'm most interested in how
+modern web apps are actually built and where they break; authentication and authorization, session handling, APIs, client/server boundaries, and the small implemenation
+details that turn into real vulnerabilities.
 
-![Astro Paper](public/astropaper-og.jpg)
+This blog is my working notebook. I document labs, write-ups, and lessons learned while improving my web security skills - from understanding core web concepts
+to testing real-world application behavior. My goal is to write in a way that's clear, repeatable, and useful: what I tested, what I expected, what happened, and what I'd do
+differently next time.
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+![Falling into Void](public/falling.png)
 
-## Features
+Occasionally, I step away from the screen to write about travel, cars, and other interests beyond tech. But the theme stays the same: curiosity, discipline, and consistent progress
+over time.
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+If you're learning too: take what helps, verify everything in your own environment, and build your understanding one layer at a time.
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+**Thanks for visiting and taking the time to read - I really appreciate it. Shorhakalutyun** 🙏
 
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
